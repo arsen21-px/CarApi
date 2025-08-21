@@ -1,0 +1,242 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(49.48deg, #D9E1FF 16.62%, #DFF4FF 73.9%);
+    font-family: 'Roboto', sans-serif;
+}
+
+header {
+    width: 1470px;
+    margin: auto;
+    margin-top: 50px;
+}
+
+.cat {
+    display: flex;
+    justify-content: space-between;
+
+    button {
+        width: 250px;
+        height: 70px;
+        font-size: 24px;
+        font-weight: 500;
+        border: none;
+        border-radius: 12px;
+        background-color: #D9E1FF;
+        box-shadow: 0 0 20px rgba(183, 138, 226, 0.425);
+        margin-top: 20px;
+    }
+
+    select {
+        position: absolute;
+        left: 1070px;
+        width: 200px;
+        height: 50px;
+        font-size: 22px;
+        padding: 11px;
+        outline: none;
+        border-radius: 6px;
+        border: none;
+        margin-top: 33px;
+    }
+}
+
+.ctg {
+    h1 {
+        font-size: 50px;
+        font-weight: 600;
+    }
+
+    p {
+        font-size: 22px;
+        color: grey;
+        font-weight: 400;
+        padding-top: 10px;
+    }
+}
+
+.post {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+
+    input {
+        width: 400px;
+        height: 50px;
+        outline: none;
+        border-radius: 8px;
+        border: none;
+        font-size: 19px;
+        padding-left: 15px;
+        margin-bottom: 30px;
+    }
+}
+
+.ctgs {
+    display: flex;
+    gap: 35px;
+
+    button {
+        width: 160px;
+        height: 50px;
+        border: none;
+        background-color: #f1faff;
+        border-radius: 7px;
+        font-size: 18px;
+        font-weight: 600;
+        transition: background-color 0.2s ease;
+    }
+
+    button:hover {
+        background-color: #D9E1FF;
+    }
+}
+
+.ctgs .all{
+    width: 100px;
+    height: 50px;
+}
+
+main {
+    margin: auto;
+    width: 1470px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    margin-bottom: 100px;
+    margin-top: 70px;
+}
+
+.head {
+    height: 78px;
+    background: linear-gradient(49.48deg, #D9E1FF 16.62%, #d4f1ff 73.9%);
+    border-top-left-radius: 14px;
+    border-top-right-radius: 14px;
+    color: black;
+    text-align: center;
+    padding: 7px;
+
+    h3 {
+        font-size: 22px;
+        font-weight: 800;
+    }
+
+    h2 {
+        padding-top: 5px;
+        font-size: 28px;
+        color: green;
+    }
+}
+
+.theCar {
+    width: 330px;
+    background-color: white;
+    border-radius: 14px;
+}
+
+.carImg {
+    width: 330px;
+    height: 180px;
+}
+
+.infor {
+    display: flex;
+    padding: 15px 45px 10px;
+    gap: 45px;
+}
+
+.infor div {
+    display: flex;
+    flex-direction: column;
+
+    span {
+        font-size: 16px;
+        padding-top: 3px;
+    }
+}
+
+.bi-pc-display {
+    font-size: 30px;
+    margin-left: 10px;
+}
+
+.sp {
+    margin-left: 10px;
+}
+
+.infor div img {
+    width: 32px;
+    height: 32px;
+    margin-left: 7px;
+}
+
+.country {
+    width: 120px;
+    height: 70px;
+    margin-left: 103px;
+    margin-top: 10px;
+}
+
+.color {
+    font-size: 30px;
+    text-align: center;
+    padding: 15px 0 20px;
+}
+
+.color span {
+    font-weight: 600;
+}
+
+.over {
+    display: flex;
+    position: absolute;
+    align-items: center;
+    justify-content: center;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.373);
+}
+
+.modal {
+    width: 600px;
+    border-radius: 10px;
+    background-color: white;
+    padding: 30px 25px 10px;
+    h1{
+        text-align: center;
+        margin-bottom: 25px;
+    }
+}
+
+.flex input,
+.send {
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 4px;
+    border: 1px solid gray;
+}
+
+.flex{
+    display: flex;
+    gap: 20px;
+}
+
+.flex1,
+.flex2{
+    display: flex;
+    flex-direction: column;
+}
+
+.send{
+    background: linear-gradient(49.48deg, #D9E1FF 16.62%, #d4f1ff 73.9%);
+    border: none;
+}
